@@ -1,7 +1,5 @@
 ### Hi, I'm Bianca 👋
 
-[🇧🇷 Português](https://github.com/iambiancasouza/iambiancasouza/blob/main/README.pt-BR.md)
-
 Full stack developer entering my final semester of Software Engineering. I like taking an idea all the way to a live app, with AI agents in my daily workflow.
 
 **What I'm building**
